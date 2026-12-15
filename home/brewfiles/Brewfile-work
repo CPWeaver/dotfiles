@@ -1,7 +1,6 @@
 tap "codeship/taps" 
 
 #cask "robo-3t"
-cask "cursor"
 
 cask "sequel-ace"
 # cask "visual-studio-code"
@@ -20,8 +19,6 @@ brew "yq"
 brew "jq"
 brew "libpq"
 brew "postgis"
-tap "anomalyco/tap", "git@github.com:anomalyco/homebrew-tap.git"
-brew "anomalyco/tap/opencode-v2"
 brew "glab"
 
 brew "docker"
@@ -39,6 +36,8 @@ brew "doppler"
 brew "postgresql"
 
 brew "gnu-sed"
+
+cask "claude-code"
 
 # assured-observer
 cask "dotnet-sdk"

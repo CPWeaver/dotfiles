@@ -25,6 +25,7 @@ brew "zoxide"
 # dependencies for compiling neovim
 #brew "luajit"
 brew "luarocks"
+brew "zig"
 
 # dependencies for compiling tmux
 brew "libevent"
@@ -32,20 +33,6 @@ brew "automake"
 brew "pkg-config"
 brew "utf8proc"
 brew "jemalloc"
-
-# dependencies for compiling kitty
-brew "lcms2" 
-brew "librsync"
-
-# dependencies for compiling keepassxc
-# this breaks harfbuzz which is used for kitty
-# brew "qt"
-# brew "libgcrypt"
-# brew "libyubikey"
-# brew "ykpers"
-# brew "argon2"
-# brew "libsodium"
-# brew "qrencode"
 
 brew "reattach-to-user-namespace"
 brew "ruby", link: true
@@ -62,8 +49,13 @@ cask "firefox"
 # cask "slack"
 cask "keymapp"
 
-# cask "kitty"
+tap "anomalyco/tap", "git@github.com:anomalyco/homebrew-tap.git"
+brew "anomalyco/tap/opencode-v2"
+brew "chatgpt"
+cask "codex"
+
 cask "ghostty"
+
 cask "gimp"
 cask "rectangle"
 cask "logi-options+"

@@ -51,7 +51,7 @@ cask "keymapp"
 
 tap "anomalyco/tap", "git@github.com:anomalyco/homebrew-tap.git"
 brew "anomalyco/tap/opencode-v2"
-brew "chatgpt"
+cask "chatgpt"
 cask "codex"
 
 cask "ghostty"
